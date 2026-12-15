@@ -29,10 +29,10 @@ class TestDay004Calculus(unittest.TestCase):
             calculus.central_difference(calculus.square, 2, h=0)
 
     def test_simple_loss(self):
-        self.assertAlmostEqual(calculus.simple_loss(0.5, 2, 3), 0.5)
+        self.assertAlmostEqual(calculus.simple_loss(0.5, 2, 2), 0.5)
 
     def test_simple_loss_gradient(self):
-        self.assertAlmostEqual(calculus.simple_loss_gradient(0.5, 2, 3), -2.0)
+        self.assertAlmostEqual(calculus.simple_loss_gradient(0.5, 2, 2), -2.0)
 
     def test_gradient_descent_update(self):
         self.assertAlmostEqual(calculus.gradient_descent_step(0.5, -2.0, 0.1), 0.7)
