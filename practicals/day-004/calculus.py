@@ -51,7 +51,7 @@ def main() -> None:
 
     weight = 0.5
     input_value = 2.0
-    target = 3.0
+    target = 2.0
     loss = simple_loss(weight, input_value, target)
     gradient = simple_loss_gradient(weight, input_value, target)
     updated_weight = gradient_descent_step(weight, gradient, learning_rate=0.1)
