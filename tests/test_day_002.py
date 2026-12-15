@@ -1,6 +1,6 @@
 import unittest
 
-from lectures.day_002.perceptron_xor import Perceptron, evaluate
+from practicals.day_002.perceptron_xor import Perceptron, evaluate
 
 
 class TestDay002Perceptron(unittest.TestCase):
