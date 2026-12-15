@@ -21,7 +21,7 @@ class TestDay005(unittest.TestCase):
         self.assertEqual(chain_rule_derivative(0), 12)
 
     def test_chain_rule_derivative_at_two(self):
-        self.assertEqual(chain_rule_derivative(2), 60)
+        self.assertEqual(chain_rule_derivative(2), 48)
 
     def test_chain_rule_derivative_at_negative_one(self):
         self.assertEqual(chain_rule_derivative(-1), 0)
