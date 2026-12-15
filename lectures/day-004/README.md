@@ -47,12 +47,12 @@ w_new = w_old - learning_rate × gradient
 If the gradient is negative, this update increases the weight. If positive, it decreases the weight. The learning rate controls the step size.
 
 ## 5. Worked example
-Let w=0.5, x=2, target=3.
+Let w=0.5, x=2, target=2.
 - prediction = 0.5 × 2 = 1
-- error = 1 - 3 = -2
-- loss = 1/2 × (-2)² = 2
-- gradient = (-2) × 2 = -4
-- with learning rate 0.1: new weight = 0.5 - 0.1 × (-4) = 0.9
+- error = 1 - 2 = -1
+- loss = 1/2 × (-1)² = 0.5
+- gradient = (-1) × 2 = -2
+- with learning rate 0.1: new weight = 0.5 - 0.1 × (-2) = 0.7
 
 The code's expected values should match this derivation.
 
