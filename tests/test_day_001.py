@@ -4,7 +4,7 @@ from pathlib import Path
 
 PRACTICAL_PATH = (
     Path(__file__).resolve().parents[1]
-    / "lectures"
+    / "practicals"
     / "day-001"
     / "practical_001.py"
 )
