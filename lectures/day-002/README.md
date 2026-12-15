@@ -98,10 +98,12 @@ Google Research's 2017 Transformer paper is a direct milestone in this history. 
 
 ## 10. Practical — implement a perceptron
 
+The canonical learner code is in `practicals/day-002/perceptron_xor.py`; use the practical folder for all hands-on coding.
+
 Run from the repository root:
 
 ```bash
-python lectures/day-002/perceptron_xor.py
+python practicals/day-002/perceptron_xor.py
 ```
 
 The script trains a single perceptron on AND (a linearly separable task), then demonstrates that the same single-layer model does not solve XOR. It uses only Python standard-library arithmetic; no ML framework is used.
